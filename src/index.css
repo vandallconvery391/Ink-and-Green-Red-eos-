@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --bg-warm: #f5f5f0;
+  --olive-accent: #5A5A40;
+  --ink-black: #1a1a1a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-warm);
+  color: var(--ink-black);
+}
+
+.serif {
+  font-family: var(--font-serif);
+}
+
+.olive-button {
+  background-color: var(--olive-accent);
+  color: white;
+  border-radius: 9999px;
+  padding: 12px 24px;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+}
+
+.olive-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.olive-button:active {
+  transform: translateY(0);
+}
+
+.card {
+  background-color: #FFFFFF;
+  border-radius: 32px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(90, 90, 64, 0.1);
+}
+
+.pill-image {
+  border-radius: 32px;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+
+.period-tab.active {
+  text-decoration: underline;
+  text-underline-offset: 8px;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(90, 90, 64, 0.2);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(90, 90, 64, 0.4);
+}
